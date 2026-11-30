@@ -318,11 +318,45 @@ a {
     align-items: center;
 }
 
-@media (max-width:900px){
-    .footer-interno{
+@media (max-width:900px) {
+    .footer-interno {
         flex-direction:column;align-items:flex-start
     }
-    .footer-direita{
+    .footer-direita {
         width:100%;justify-content:space-between
+    }
+    .links-nav {
+           font-size: 2.5vw;
+           margin: 0;
+           padding: 0;
+    }
+}
+
+@media (max-width: 600px) {
+    .navbar-vidro {
+        padding: 0 12px;
+        gap: 8px;
+    }
+
+    .nome-loja {
+        font-size: 1.5rem;
+        margin: 0;
+    }
+
+    .links-nav {
+        flex: 1;
+        min-width: 0;
+        overflow-x: auto;
+        white-space: nowrap;
+        scrollbar-width: none;
+    }
+
+    .links-nav::-webkit-scrollbar {
+        display: none;
+    }
+
+    .acoes-nav svg {
+        width: 32px;
+        height: 32px;
     }
 }
