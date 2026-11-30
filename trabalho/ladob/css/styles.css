@@ -331,3 +331,32 @@ a {
            padding: 0;
     }
 }
+
+@media (max-width: 600px) {
+    .navbar-vidro {
+        padding: 0 12px;
+        gap: 8px;
+    }
+
+    .nome-loja {
+        font-size: 1.5rem;
+        margin: 0;
+    }
+
+    .links-nav {
+        flex: 1;
+        min-width: 0;
+        overflow-x: auto;
+        white-space: nowrap;
+        scrollbar-width: none;
+    }
+
+    .links-nav::-webkit-scrollbar {
+        display: none;
+    }
+
+    .acoes-nav svg {
+        width: 32px;
+        height: 32px;
+    }
+}
