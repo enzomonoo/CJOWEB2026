@@ -149,11 +149,12 @@ main, .disco-container {
     border: 1px solid rgba(255, 255, 255, 0.1);
     box-shadow: 0 30px 60px rgba(0, 0, 0, 0.5);
     font-weight: 700;   text-shadow:
-       3px  3px     0 var(--cor-primaria-album),
+       2px  3px     0 var(--cor-primaria-album),
       -1px -1px     0 var(--cor-primaria-album),  
        1px -1px     0 var(--cor-primaria-album),
       -1px  1px     0 var(--cor-primaria-album),
        1px  1px     0 var(--cor-primaria-album);
+    font-size: 15pt
 }
 
 .display-comprar {
@@ -166,9 +167,8 @@ main, .disco-container {
 
 .botao-add-carrinho {
     position: relative;
-    background: var(--cor1);
-    color: white;
-    border: none;
+    background: var(--cor2);
+    border-color: var(--cor1);
     border-radius: 12px;
     padding: 14px 28px;
     font-size: 16px;
@@ -185,9 +185,24 @@ main, .disco-container {
 }
 
 .botao-add-carrinho:hover {
-    background: #334155;
+    background: var(--cinza);
     transform: translateY(-2px);
     box-shadow: 0 10px 15px -3px rgba(0,0,0,0.15);
+    color:var(--branco);
+}
+
+.botao-add-carrinho svg, .botao-add-carrinho span {
+    transition: color 0.5s;
+}
+
+.botao-add-carrinho:hover svg, .botao-add-carrinho:hover span {
+    color: var(--branco);
+    font-weight: 700;   text-shadow:
+        0px 0px     0 transparent,
+        0px 0px     0 transparent,  
+        0px 0px     0 transparent,
+        0px 0px     0 transparent,
+        0px 0px     0 transparent
 }
 
 .conteudo-botao-carrinho {
@@ -198,6 +213,7 @@ main, .disco-container {
 }
 
 .icone-botao-carrinho {
+    color:var(--cor-detalhe-album);
     flex-shrink: 0;
     width: 20px;
     height: 20px;
@@ -205,7 +221,9 @@ main, .disco-container {
     stroke: currentColor;
     stroke-linecap: round;
     stroke-linejoin: round;
+    transition: color 0.5s;
 }
+
 
 .carregador {
     display: none;
@@ -267,6 +285,74 @@ main, .disco-container {
 .botao-add-carrinho.carrinho-adcionado .icone-check {
     display: block;
 }
+
+h1.preco-comprar {
+    font-weight: 800;
+    font-size: 40pt;
+    margin: 0;
+    padding: 0;
+    padding-bottom: 7vh;
+}
+
+.texto-botao {
+    color:white;
+    border-radius: 24px;
+    font-weight: 700;   text-shadow:
+       3px  2px     0 var(--cor-primaria-album),
+      -1px -1px     0 var(--cor-primaria-album),  
+       1px -1px     0 var(--cor-primaria-album),
+      -1px  1px     0 var(--cor-primaria-album),
+       1px  1px     0 var(--cor-primaria-album);
+}
+
+.texto-comprar {
+    font-size: 17pt;
+}
+
+.quantidade-comprar {
+  display: flex;
+  border: 2px solid var(--branco);
+  border-radius: 4px;
+  overflow: hidden;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  margin: 1vh;
+}
+
+.quantidade-comprar button {
+  background-color: var(--cor-primaria-album);
+  color: var(--branco);
+  border: none;
+  cursor: pointer;
+  font-size: 20px;
+  width: 30px;
+  height: auto;
+  text-align: center;
+  transition: background-color 0.5s;
+}
+
+.quantidade-comprar button:hover {
+  background-color: var(--cinza);
+}
+
+.caixa-quantidade {
+  width: 40px;
+  text-align: center;
+  border: none;
+  padding: 8px 10px;
+  font-size: 16px;
+  outline: none;
+}
+
+.caixa-quantidade::-webkit-inner-spin-button,
+.caixa-quantidade::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.caixa-quantidade[type="number"] {
+  -moz-appearance: textfield;
+}
+
 
 @keyframes rotacionar {
     to {transform: rotate(360deg); }
