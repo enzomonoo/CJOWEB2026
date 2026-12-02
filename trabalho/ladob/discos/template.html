@@ -16,12 +16,12 @@
         </a>
         <!-- Links da Nav Bar -->
         <div class="links-nav">
-            <a href="../discos/index.html" class="item-nav">Discos</a>
-            <a href="../procurar/index.html" class="item-nav">Procurar</a>
-            <a href="../artistas/index.html" class="item-nav">Artistas</a>
-            <a href="../generos/index.html" class="item-nav">Gêneros</a>
-            <a href="../perfil/index.html" class="item-nav">Perfil</a>
-            <a href="../sobre/index.html" class="item-nav">Sobre</a>
+            <a href="../discos/" class="item-nav">Discos</a>
+            <a href="../busca/" class="item-nav">Procurar</a>
+            <a href="../artistas/" class="item-nav">Artistas</a>
+            <a href="../generos/" class="item-nav">Gêneros</a>
+            <a href="../perfil/" class="item-nav">Perfil</a>
+            <a href="../sobre/" class="item-nav">Sobre</a>
         </div>
         <!-- Botoes do Nav -->
         <div class="acoes-nav">
@@ -83,10 +83,10 @@
     <div class="display-produto">
         <div class="display-disco">
             <!-- Nome e Artista do Disco -->
-             <a href="../artistas/NOMEDOARTISTA">
-                <p class="disco-artista">Black Sabbath</p>
+             <a href="../artistas/rammstein.html">
+                <p class="disco-artista">Rammstein</p>
             </a>
-            <h2 class="disco-titulo">Paranoid - 1970</h2>
+            <h2 class="disco-titulo">Reise Reise - 2004</h2>
             <!-- Imagem do Disco -->
             <div class="disco-wrap" id="disco-3D">
                 <div class="disco-interno">
@@ -94,7 +94,7 @@
                     <div class="disco-camada camada-1"></div>
                     <div class="disco-camada camada-2">
                         <div class="disco-nome">
-                            <img src="../img/GoldAbba.jpg" alt="Capa do álbum NOMEALBUM" id="capa-produto" class="capa-disco">
+                            <img src="../img/ReiseReiseRammstein.jpg" alt="Capa do álbum Reise Reise" id="capa-produto" class="capa-disco">
                         </div>
                     </div>
                 </div>
@@ -102,11 +102,28 @@
         </div>
         <div class="display-caracteristicas">
             <h2>Caracteristicas : </h2>
-            <p class="texto-caracteristicas">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Itaque ullam corporis laborum enim reiciendis totam vero. Blanditiis deleniti facere eius earum fugiat sed enim! Neque iste laudantium voluptates rerum. Inventore, dolorum quis corporis, soluta rerum labore accusamus deleniti nemo cum quae sit iure totam mollitia ullam facere atque? Numquam, ipsam?</p>
+            <p class="texto-caracteristicas">Com guitarras pesadas, batidas marcantes e vocais em alemão, Reise, Reise mostra o Rammstein em sua combinação característica de metal industrial e refrões grandiosos. A produção alterna momentos de impacto com passagens mais melódicas, criando um álbum intenso e cheio de contrastes.</p>
+            <p>Os seus destaques são “Mein Teil”, “Amerika” e “Ohne dich”, que revelam diferentes facetas do disco, a força incisiva com tons de melancolia. Uma ótima escolha para quem busca um álbum de metal com identidade sonora forte e presença de sobra. </p>
+            <h2>Especificações : </h2>
+            <p>Quantidade de LPs : 2</p>
+            <p>Tamanho : 12 Polegadas</p>
+            <p>Canais : Stereo</p>
+            <p>Pais de Origem : Alemanha</p>
         </div>
         <div class="display-comprar">
-            <h2>Comprar : </h2>
-            <p class="texto-comprar">Lorem ipsum dolor sit amet consectetur adipisicing elit. Perferendis quisquam quod quo perspiciatis ea repellendus commodi, culpa beatae inventore nesciunt?</p>
+               <h1 class="preco-comprar" id="preco-comprar">R$199,90</h1>
+            <p class="texto-comprar">
+                Estoque DISPONÍVEL<br><br>
+                Em até <span id="num-parcelas"></span>x de R$<span id="valor-parcela"></span><br>
+                (total parcelado R$<span id="valor-total-parcelado"></span>)<br><br>
+                <span id="pct-desconto"></span>% OFF No PIX : R$<span id="valor-pix"></span><br><br>
+                Devolução grátis, dentro de 7 dias após a entrega do disco<br>
+            </p>
+            <div class="quantidade-comprar" id="quantidade-comprar">
+                <button class="menos" id="menos">&minus;</button>
+                <input type="number" class="caixa-quantidade" value="1" min="1" max="10">
+                <button class="mais" id="mais">&plus;</button>
+            </div>
             <button class="botao-add-carrinho">
                 <span class="conteudo-botao-carrinho">
                 <span class="texto-botao">Colocar na Sacola</span>
@@ -131,11 +148,11 @@
             </a>
             <div class="links-footer">
                 <a href="../discos/" class="item-nav">Discos</a>
-                <a href="https://github.com/enzomonoo" class="item-nav">Github</a>
+                <a href="https://github.com/enzomonoo/CJOWEB2026/tree/main/trabalho/ladob" class="item-nav">Github</a>
                 <a href="https://www.ifspcjo.edu.br/" class="item-nav">IFSP - CJO</a>
-                <a href="../generos/index.html" class="item-nav">Contato</a>
-                <a href="../perfil/index.html" class="item-nav">Perfil</a>
-                <a href="../sobre/index.html" class="item-nav">Sobre</a>
+                <a href="https://wa.me/5512991154846" class="item-nav">Contato</a>
+                <a href="../perfil/" class="item-nav">Perfil</a>
+                <a href="../sobre/" class="item-nav">Sobre</a>
             </div>
             <div class="footer-direita">
                 <span class="footer-copyright">2026 - Enzo Monoo</span>
@@ -147,6 +164,8 @@
     <script type="text/javascript" src="../js/efeito3DDisco.js"></script>
     <script type="text/javascript" src="../js/carrinho.js"></script>
     <script type="text/javascript" src="../js/addCarrinho.js"></script>
+    <script type="text/javascript" src="../js/calculoComprar.js"></script>
+    <script type="text/javascript" src="../js/quantidadeCompra.js"></script>
 </body>
 </html>
 
