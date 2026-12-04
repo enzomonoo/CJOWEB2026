@@ -1,0 +1,111 @@
+:root{
+    /*Vars para as cores, nao usar para RGBA*/
+    --preto : #1B2021;
+	--cinza : #30343F;
+	--vermelho : #89023E;
+	--rosa : #EA638C;
+    --branco : #FFD9DA;
+}
+
+.wrap-cadastro {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 40px;
+    position: relative;
+}
+.passo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  z-index: 2;
+  position: relative;
+}
+.circulo-cadastro {
+  width: 35px;
+  height: 35px;
+  border-radius: 50%;
+  background: white;
+  border: 2px solid var(--branco);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+  color: var(--cinza);
+  transition: all 0.5s ease;
+}
+.titulo-cadastro {
+  margin-top: 8px;
+  font-size: 0.8rem;
+  color: var(--cinza);
+  font-weight: 500;
+}
+.linha-cadastro {
+  flex: 1;
+  height: 2px;
+  background: var(--branco);
+  margin: 0 -10px 25px -10px;
+  z-index: 1;
+  transition: background 0.5s ease;
+}
+.passo.active .circulo-cadastro {
+  border-color: var(--rosa);
+  color: var(--rosa);
+}
+.passo.active .titulo-cadastro {
+  color: var(--rosa);
+}
+.passo.completed .circulo-cadastro {
+  background: var(--rosa);
+  border-color: var(--rosa);
+  color: white;
+}
+.linha-cadastro.completed {
+  background: var(--rosa);
+}
+
+.passo-form {
+  display: none;
+  animation: fade 0.5s ease-in-out;
+}
+.passo-form.active {
+  display: block;
+}
+@keyframes fade {
+  from { opacity: 0; transform: translateY(5px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.passo-form h2 {
+  margin: 0 0 20px 0;
+  color: white;
+  font-size: 1.5rem;
+}
+.botao-cadastro {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 30px;
+}
+button {
+  padding: 12px 24px;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.botao-proximo, .botao-enviar {
+  background: var(--rosa);
+  color: white;
+}
+.botao-proximo:hover, .botao-enviar:hover {
+  background: var(--branco);
+  color: var(--preto);
+}
+.botao-voltar {
+  background: var(--rosa);
+  color: var(--cinza);
+}
+.botao-voltar:hover {
+  background: white;
+}
