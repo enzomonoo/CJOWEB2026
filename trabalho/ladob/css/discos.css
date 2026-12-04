@@ -142,8 +142,9 @@ main, .disco-container {
 .display-caracteristicas, .display-comprar {
     color: white;
     height: auto;
-    padding: 1vh;
     margin: 4vh 2vh 2vh 1vh;
+    line-height: 18pt;
+    padding: 2%;
     background: linear-gradient(135deg, var(--cor1), var(--cor2));
     border-radius: 24px;
     border: 1px solid rgba(255, 255, 255, 0.1);
@@ -353,6 +354,9 @@ h1.preco-comprar {
   -moz-appearance: textfield;
 }
 
+.toca-trecho {
+    border-radius: 12px;
+}
 
 @keyframes rotacionar {
     to {transform: rotate(360deg); }
