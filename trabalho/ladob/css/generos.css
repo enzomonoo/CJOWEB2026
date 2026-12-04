@@ -1,0 +1,101 @@
+.main-generos {
+    width: 85%;
+    max-width: 1200px;
+    margin: 50px auto 70px;
+}
+
+.main-generos .titulo-display {
+    text-align: center;
+    margin-bottom: 12px;
+}
+
+.descricao-generos {
+    text-align: center;
+    color: var(--cinza);
+    margin-bottom: 35px;
+    line-height: 1.6;
+}
+
+.tabela-container {
+    width: 100%;
+    overflow-x: auto;
+    border-radius: 16px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    background: rgba(255, 255, 255, 0.04);
+    backdrop-filter: blur(15px);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.25);
+}
+
+.tabela-generos {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.tabela-generos thead {
+    background: rgba(234, 99, 140, 0.15);
+}
+
+.tabela-generos th {
+    padding: 20px;
+    color: var(--rosa);
+    font-size: 0.95rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.tabela-generos td {
+    padding: 18px 20px;
+    color: var(--branco);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    line-height: 1.7;
+}
+
+.tabela-generos tbody tr {
+    transition: background 0.25s ease;
+}
+
+.tabela-generos tbody tr:hover {
+    background: rgba(234, 99, 140, 0.09);
+}
+
+.tabela-generos tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.tabela-generos td:first-child {
+    font-weight: 700;
+    color: var(--rosa);
+    white-space: nowrap;
+}
+
+.tabela-generos td:nth-child(2) {
+    text-align: center;
+    font-weight: 700;
+}
+
+.tabela-generos td a {
+    color: var(--branco);
+    text-decoration: none;
+    transition: color 0.25s ease;
+}
+
+.tabela-generos td a:hover {
+    color: var(--rosa);
+    text-decoration: underline;
+}
+
+@media (max-width: 768px) {
+    .pagina-generos {
+        width: 95%;
+    }
+
+    .tabela-generos {
+        min-width: 650px;
+    }
+
+    .tabela-generos th,
+    .tabela-generos td {
+        padding: 14px;
+    }
+}
