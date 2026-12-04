@@ -287,12 +287,13 @@ main, .disco-container {
     display: block;
 }
 
-h1.preco-comprar {
+.preco-comprar {
     font-weight: 800;
-    font-size: 40pt;
+    font-size: 3.5rem;
     margin: 0;
     padding: 0;
     padding-bottom: 7vh;
+    margin-top: 7vh;
 }
 
 .texto-botao {
@@ -365,7 +366,7 @@ h1.preco-comprar {
 @keyframes desenharCheck {
     to {stroke-dashoffset: 0;}
 }
-@media (max-width: 900px) {
+@media (max-width: 1120px) {
     .display-produto {
         grid-template-columns: 1fr;
     }
