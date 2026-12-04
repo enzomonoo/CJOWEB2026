@@ -1,0 +1,147 @@
+
+.pagina-perfil {
+    width: 90%;
+    max-width: 950px;
+    margin: 40px auto 60px;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.pagina-perfil .titulo-display {
+    text-align: center;
+    margin: 0 0 10px;
+}
+
+.card-perfil,
+.card-pedidos {
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 20px;
+    padding: 30px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+}
+
+.perfil-cabecalho {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    margin-bottom: 25px;
+}
+
+.perfil-avatar {
+    width: 100px;
+    height: 100px;
+    flex-shrink: 0;
+    border-radius: 50%;
+    background: var(--vermelho);
+    border: 3px solid var(--rosa);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2rem;
+    font-weight: bold;
+    color: var(--branco);
+}
+
+.perfil-identificacao h2 {
+    margin: 0 0 8px;
+    font-size: 1.7rem;
+}
+
+.perfil-identificacao p {
+    margin: 0 0 10px;
+    color: var(--branco);
+    opacity: 0.8;
+}
+
+.card-perfil hr {
+    border: none;
+    border-top: 1px solid rgba(255, 217, 218, 0.2);
+    margin: 25px 0;
+}
+
+.card-perfil h3,
+.card-pedidos h2 {
+    color: var(--rosa);
+    margin-bottom: 25px;
+}
+
+.dados-perfil {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.dado label {
+    font-size: 0.85rem;
+    opacity: 0.7;
+}
+
+.dado p {
+    font-size: 1rem;
+    font-weight: 600;
+    margin-top: 7px;
+}
+
+.pedidos-vazio {
+    text-align: center;
+    padding: 30px 15px;
+}
+
+.icone-pedidos {
+    font-size: 3rem;
+    color: var(--rosa);
+}
+
+.pedidos-vazio h3 {
+    margin: 15px 0 10px;
+}
+
+.pedidos-vazio p {
+    opacity: 0.75;
+    line-height: 1.6;
+    margin-bottom: 25px;
+}
+
+.botao-perfil {
+    display: inline-block;
+    padding: 12px 25px;
+    background: var(--rosa);
+    color: var(--preto);
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.botao-perfil:hover {
+    background: var(--branco);
+    transform: translateY(-3px);
+}
+
+.voltar-loja {
+    text-align: center;
+    margin-top: 5px;
+}
+
+@media (max-width: 600px) {
+
+    .pagina-perfil {
+        width: 92%;
+    }
+
+    .card-perfil,
+    .card-pedidos {
+        padding: 22px;
+    }
+
+    .perfil-cabecalho {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .dados-perfil {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+}

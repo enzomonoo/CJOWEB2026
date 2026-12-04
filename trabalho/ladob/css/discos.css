@@ -308,6 +308,7 @@ main, .disco-container {
 }
 
 .texto-comprar {
+    text-align: center;
     font-size: 17pt;
 }
 
@@ -357,6 +358,118 @@ main, .disco-container {
 
 .toca-trecho {
     border-radius: 12px;
+}
+
+
+.estoque-form[hidden],
+.estoque-sucesso[hidden],
+.estoque-erro[hidden] {
+    display: none !important;
+}
+
+.texto-estoque {
+    text-align: center;
+    color: var(--rosa);
+}
+
+.estoque-erro {
+    text-align: center; 
+    color: white;
+    font-weight: 700;   text-shadow:
+       3px  3px     0 var(--vermelho),
+      -1px -1px     0 var(--vermelho),  
+       1px -1px     0 var(--vermelho),
+      -1px  1px     0 var(--vermelho),
+       1px  1px     0 var(--vermelho);
+    
+}
+
+.estoque-form {
+    width: 100%;
+}
+
+.container-estoque {
+    display: flex;
+    gap: 10px;
+    width: 100%;
+    align-items: stretch;
+}
+
+.container-estoque input {
+    flex: 1;
+    min-width: 0;
+    border-radius: 9px;
+    padding: 10px 12px;
+    color: var(--cinza);
+    font-size: 13px;
+    font-family: inherit;
+    transition: border-color 0.3s;
+}
+
+.container-estoque input:focus {
+    outline: none;
+    border-color: var(--rosa);
+}
+
+.container-estoque input.is-invalid {
+    border: 1px solid var(--vermelho);
+}
+
+.container-estoque button {
+    background: var(--cor-detalhe-album);
+    border: none;
+    border-radius: 9px;
+    padding: 10px 16px;
+    color: white;
+    font-size: 12.5px;
+    font-weight: 800;
+    cursor: pointer;
+    white-space: nowrap;
+    transition: background 0.3s;
+}
+
+.container-estoque button:hover {
+    background: var(--rosa);
+}
+
+.estoque-sucesso {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    width: 100%;
+    padding-top: 0.2rem;
+}
+
+.copia-sucesso {
+    font-size: 1.2rem;
+    color: white;
+    line-height: 1.4;
+    margin-bottom: 8px;
+}
+
+.copia-sucesso b {
+    color: var(--rosa);
+}
+
+.sucesso-icone {
+    padding: 0.75rem;
+    margin: 0.2rem;
+    aspect-ratio: 1;
+    background-color: var(--cinza);
+    border-radius: 99px;
+    font-size: 24pt;
+    color: var(--rosa);
+}
+
+.alterar-email {
+    background: none;
+    border: none;
+    color: var(--rosa);
+    font-size: 1rem;
+    font-weight: 700;
+    cursor: pointer;
+    text-decoration: underline;
 }
 
 @keyframes rotacionar {

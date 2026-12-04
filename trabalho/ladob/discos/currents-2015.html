@@ -110,7 +110,7 @@
                 height="85"
                 allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
                 loading="lazy"
-                title="Ouça um trecho de Demon Days - Gorillaz">
+                title="Ouça um trecho de Currents - Tame Impala">
             </iframe>
             <h2>Caracteristicas : </h2>
             <p class="texto-caracteristicas">Em Currents, Tame Impala leva a psicodelia a um território mais pop e eletrônico, com sintetizadores brilhantes, grooves envolventes e camadas sonoras cuidadosamente construídas. O álbum mantém um clima contemplativo, mas traz melodias acessíveis e batidas que convidam a voltar para mais uma audição.</p>
@@ -149,6 +149,23 @@
                 <polyline points="20 6 9 17 4 12"></polyline>
             </svg>
             </button> -->
+            <div class="estoque-form" id="estoque-form">
+                <p class="texto-estoque">Seja notificado quando este disco voltar</p>
+                <form id="form-notificar-estoque" novalidate>
+                    <div class="container-estoque">
+                        <input type="email" id="estoque-email" placeholder="email@exemplo.com" autocomplete="email"/>
+                        <button type="submit">Me Avise!</button>
+                    </div>
+                    <p class="estoque-erro" id="estoque-erro" hidden>Entre um E-mail válido</p>
+                </form>
+            </div>
+
+            <div class="estoque-sucesso" id="estoque-sucesso" hidden>
+                <div class="sucesso-icone">&#10003;</div>
+                <p class="titulo-sucesso">Você está na lista!</p>
+                <p class="copia-sucesso">Vamos notificar no E-mail <b id="email-sucesso"></b>.</p>
+                <button type="button" class="alterar-email" id="alterar-email">E-mail errado? Edite aqui</button>
+            </div>
         </div>
     </div>
     <!-- Footer -->
@@ -177,6 +194,7 @@
     <script type="text/javascript" src="../js/addCarrinho.js"></script>
     <script type="text/javascript" src="../js/calculoComprar.js"></script>
     <script type="text/javascript" src="../js/quantidadeCompra.js"></script>
+    <script type="text/javascript" src="../js/notificarEstoque.js"></script>
 </body>
 </html>
 
