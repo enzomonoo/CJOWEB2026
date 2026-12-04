@@ -396,14 +396,15 @@ main, .disco-container {
 }
 
 .container-estoque input {
-    flex: 1;
-    min-width: 0;
-    border-radius: 9px;
-    padding: 10px 12px;
-    color: var(--cinza);
-    font-size: 13px;
-    font-family: inherit;
-    transition: border-color 0.3s;
+    width: 100%;
+    padding: 14px 16px;
+    background: rgba(0, 0, 0, 0.2);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 12px;
+    color: var(--branco);
+    font-size: 1rem;
+    outline: none;
+    transition: border-color 0.2s;
 }
 
 .container-estoque input:focus {

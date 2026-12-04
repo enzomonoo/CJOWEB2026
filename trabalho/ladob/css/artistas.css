@@ -1,0 +1,61 @@
+:root{
+    /*Vars para as cores, nao usar para RGBA*/
+    --preto : #1B2021;
+	--cinza : #30343F;
+	--vermelho : #89023E;
+	--rosa : #EA638C;
+    --branco : #FFD9DA;
+}
+
+.pagina-artistas {
+    width: 90%;
+    max-width: 1100px;
+    margin: 50px auto;
+}
+
+.pagina-artistas .titulo-display {
+    text-align: center;
+    margin-bottom: 2vh;
+}
+
+.lista-artistas {
+    list-style: none;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
+
+.lista-artistas li {
+    background: var(--rosa);
+    border: 1px solid var(--cinza);
+    border-radius: 12px;
+    padding: 18px;
+    text-align: center;
+    transition: 0.5s ease;
+}
+
+.lista-artistas li a {
+    color: var(--branco);
+    text-decoration: none;
+    transition: color 0.5s ease;
+}
+
+.lista-artistas li:hover a, .lista-artistas li a:hover {
+    color: var(--rosa) !important;
+}
+.lista-artistas li:hover {
+    background-color: var(--branco);
+}
+
+@media (max-width: 768px) {
+    .lista-artistas {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 480px) {
+    .lista-artistas {
+        grid-template-columns: 1fr;
+    }
+}
