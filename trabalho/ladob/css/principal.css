@@ -94,6 +94,7 @@
     font-weight: 700;
     font-size: 2em;
 }
+
 .tags-genero {
     display: flex;
     flex-wrap: wrap;
@@ -111,4 +112,62 @@
     border-radius: 999px;
     font-size: 0.75rem;
     line-height: 1.2;
+}
+
+.secao-artistas {
+    width: 95%;
+    max-width: 1200px;
+    margin: 60px auto;
+}
+
+.lista-artistas-destaque {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 18px;
+
+    padding: 0;
+    margin: 30px 0;
+
+    list-style-position: inside;
+}
+
+.lista-artistas-destaque li {
+    background: rgba(27, 32, 33, 0.65);
+    backdrop-filter: blur(12px);
+
+    border: 1px solid rgba(255, 217, 218, 0.15);
+    border-radius: 12px;
+
+    padding: 22px 15px;
+
+    color: var(--rosa);
+    font-size: 1.3rem;
+    font-weight: 800;
+
+    transition: all 0.3s ease;
+}
+
+.lista-artistas-destaque li a {
+    color: var(--branco);
+    text-decoration: none;
+
+    margin-left: 8px;
+
+    transition: color 0.3s ease;
+}
+
+.lista-artistas-destaque li:hover {
+    transform: translateY(-5px);
+    border-color: var(--rosa);
+    background: rgba(234, 99, 140, 0.12);
+}
+
+.lista-artistas-destaque li:hover a {
+    color: var(--rosa);
+}
+
+@media (max-width: 600px) {
+    .lista-artistas-destaque {
+        grid-template-columns: repeat(2, 1fr);
+    }
 }
