@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Generos</title>
+    <link rel="stylesheet" href="../css/styles.css">
+    <link rel="stylesheet" href="../css/principal.css">
+    <link rel="stylesheet" href="../css/generos.css">
+    <link rel="icon" href="../img/logo.png">
+</head>
+<body>
+    <nav class="navbar-vidro">
+        <!-- Nome da Loja -->
+        <a href="../" class="botao-home">
+            <span class="nome-loja">Lado b</span>
+        </a>
+        <!-- Links da Nav Bar -->
+        <div class="links-nav">
+            <a href="../discos/" class="item-nav">Discos</a>
+            <a href="../busca/" class="item-nav">Procurar</a>
+            <a href="../artistas/" class="item-nav">Artistas</a>
+            <a href="#" class="item-nav">Gêneros</a>
+            <a href="../perfil/" class="item-nav">Perfil</a>
+            <a href="../sobre/" class="item-nav">Sobre</a>
+        </div>
+        <!-- Botoes do Nav -->
+        <div class="acoes-nav">
+            <button class="icone-carrinho" id="botao-abrir">
+                <svg viewBox="0 0 24 24" width="44" height="44" stroke-width="2">
+                    <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/>
+                    <line x1="3" y1="6" x2="21" y2="6"/>
+                    <path d="M16 10a4 4 0 0 1-8 0"/>
+                </svg>
+            </button>
+    </nav>
+    <!-- Overlay do carrinho -->
+    <div class="carrinho-wrap">
+        <div class="overlay-carrinho" id="overlay-carrinho"></div>
+        <!-- Sidebar do carrinho -->
+        <div class="sidebar-carrinho" id="sidebar-carrinho">
+           <div class="header-carrinho">
+               <h2>Sacola de Discos</h2>
+               <button class="botao-fechar-carrinho" id="botao-fechar">
+                   <svg viewBox="0 0 24 24" width="24" height="25" class="icone-carrinho">
+                       <line x1="18" y1="6" x2="6" y2="18"/>
+                       <line x1="6" y1="6" x2="18" y2="18"/>
+                   </svg>
+               </button>
+           </div>
+           <!-- Corpo do carrinho -->
+           <div class="corpo-carrinho">
+               <a href="paranoid-1970.html">
+                    <div class="item-carrinho">
+                        <img src="../img/ParanoidBlackSabbath.jpg" alt="Produto" class="item-imagem">
+                        <div class="item-detalhes">
+                            <h3>Paranoid - Black Sabbath</h3>
+                            <p>R$149,90</p>
+                        </div>
+                   </div>
+               </a>
+               <a href="skeleta-2025.html">
+                   <div class="item-carrinho">
+                        <img src="../img/SkeletaGhost.jpg" alt="Produto" class="item-imagem">
+                        <div class="item-detalhes">
+                            <h3>Skeleta - Ghost</h3>
+                            <p>R$349,90</p>
+                        </div>
+                    </div>
+               </a>
+           </div>
+           <!-- Rodape do carrinho -->
+            <div class="rodape-carrinho">
+               <div class="total-carrinho">
+                    <span>Total: </span>
+                    <span>R$409,80</span>
+               </div>
+               <a href="checkout.html">
+                    <button class="botao-checkout">Ir para Checkout</button>
+               </a>
+            </div>
+        </div>    
+    </div>
+    <!-- Lista de Artistas -->
+    <h1 class="titulo-display">Generos : </h1>
+    <main class="main-generos">
+        <div class="tabela-container">
+            <table class="tabela-generos">
+                <thead>
+                    <tr>
+                        <th>Gênero</th>
+                        <th>Álbuns</th>
+                        <th>Discos disponíveis</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Heavy Metal</td>
+                        <td>3</td>
+                        <td>
+                            <a href="../discos/paranoid-1970.html">Paranoid</a>,
+                            <a href="../discos/skeleta-2025.html">Skeletá</a>,
+                            <a href="../discos/gatesofmetalfriedchickenofdeath-2005.html">Gates of Metal Fried Chicken of Death</a>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>Hard Rock</td>
+                        <td>4</td>
+                        <td>
+                            <a href="../discos/paranoid-1970.html">Paranoid</a>,
+                            <a href="../discos/reisereise-2004.html">Reise Reise</a>,
+                            <a href="../discos/skeleta-2025.html">Skeletá</a>,
+                            <a href="../discos/gatesofmetalfriedchickenofdeath-2005.html">Gates of Metal Fried Chicken of Death</a>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>Metal Clássico</td>
+                        <td>1</td>
+                        <td><a href="../discos/paranoid-1970.html">Paranoid</a></td>
+                    </tr>
+                    <tr>
+                        <td>Metal Indústrial</td>
+                        <td>1</td>
+                        <td><a href="../discos/reisereise-2004.html">Reise Reise</a></td>
+                    </tr>
+                    <tr>
+                        <td>Eletrônica</td>
+                        <td>4</td>
+                        <td>
+                            <a href="../discos/reisereise-2004.html">Reise Reise</a>,
+                            <a href="../discos/demondays-2005.html">Demon Days</a>,
+                            <a href="../discos/goldgreatesthits-1992.html">Gold Greatest Hits</a>,
+                            <a href="../discos/randomaccessmemories-2013.html">Random Access Memories</a>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>Rock</td>
+                        <td>2</td>
+                        <td>
+                            <a href="../discos/thewall-1979.html">The Wall</a>,
+                            <a href="../discos/inthecourtofthecrimsonking-2010.html">In The Court Of The Crimson King</a>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>Prog Rock</td>
+                        <td>2</td>
+                        <td>
+                            <a href="../discos/thewall-1979.html">The Wall</a>,
+                            <a href="../discos/inthecourtofthecrimsonking-2010.html">In The Court Of The Crimson King</a>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>Rock Clássico</td>
+                        <td>1</td>
+                        <td><a href="../discos/thewall-1979.html">The Wall</a></td>
+                    </tr>
+                    <tr>
+                        <td>Rock de Arena</td>
+                        <td>1</td>
+                        <td><a href="../discos/skeleta-2025.html">Skeletá</a></td>
+                    </tr>
+                    <tr>
+                        <td>Paródia</td>
+                        <td>1</td>
+                        <td><a href="../discos/gatesofmetalfriedchickenofdeath-2005.html">Gates of Metal Fried Chicken of Death</a></td>
+                    </tr>
+                    <tr>
+                        <td>Pop Rock</td>
+                        <td>1</td>
+                        <td><a href="../discos/currents-2015.html">Currents</a></td>
+                    </tr>
+                    <tr>
+                        <td>Rock Alternativo</td>
+                        <td>2</td>
+                        <td>
+                            <a href="../discos/currents-2015.html">Currents</a>,
+                            <a href="../discos/isthisit-2001.html">Is This It</a>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>Indie Pop</td>
+                        <td>1</td>
+                        <td><a href="../discos/currents-2015.html">Currents</a></td>
+                    </tr>
+                    <tr>
+                        <td>Hip-Hop</td>
+                        <td>1</td>
+                        <td><a href="../discos/demondays-2005.html">Demon Days</a></td>
+                    </tr>
+                    <tr>
+                        <td>Lo-Fi</td>
+                        <td>1</td>
+                        <td><a href="../discos/demondays-2005.html">Demon Days</a></td>
+                    </tr>
+                    <tr>
+                        <td>Disco</td>
+                        <td>2</td>
+                        <td>
+                            <a href="../discos/goldgreatesthits-1992.html">Gold Greatest Hits</a>,
+                            <a href="../discos/randomaccessmemories-2013.html">Random Access Memories</a>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>Pop</td>
+                        <td>1</td>
+                        <td><a href="../discos/goldgreatesthits-1992.html">Gold Greatest Hits</a></td>
+                    </tr>
+                    <tr>
+                        <td>Música Experimental</td>
+                        <td>1</td>
+                        <td><a href="../discos/inthecourtofthecrimsonking-2010.html">In The Court Of The Crimson King</a></td>
+                    </tr>
+                    <tr>
+                        <td>Funk</td>
+                        <td>1</td>
+                        <td><a href="../discos/randomaccessmemories-2013.html">Random Access Memories</a></td>
+                    </tr>
+                    <tr>
+                        <td>Rock Indie</td>
+                        <td>1</td>
+                        <td><a href="../discos/isthisit-2001.html">Is This It</a></td>
+                    </tr>
+                    <tr>
+                        <td>Rock de Garagem</td>
+                        <td>1</td>
+                        <td><a href="../discos/isthisit-2001.html">Is This It</a></td>
+                    </tr>
+                    <tr>
+                        <td>Rock Alternativa</td>
+                        <td>1</td>
+                        <td><a href="../discos/rageagainstthemachine-1992.html">Rage Against The Machine</a></td>
+                    </tr>
+                    <tr>
+                        <td>Metal Funk</td>
+                        <td>1</td>
+                        <td><a href="../discos/rageagainstthemachine-1992.html">Rage Against The Machine</a></td>
+                    </tr>
+                    <tr>
+                        <td>Hardcore</td>
+                        <td>1</td>
+                        <td><a href="../discos/rageagainstthemachine-1992.html">Rage Against The Machine</a></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer-informacoes">
+        <div class="footer-interno">
+            <a href="../">
+                <span class="footer-nome">Lado b</span>
+            </a>
+            <div class="links-footer">
+                <a href="" class="item-nav">Discos</a>
+                <a href="https://github.com/enzomonoo/CJOWEB2026/tree/main/trabalho/ladob" class="item-nav">Github</a>
+                <a href="https://www.ifspcjo.edu.br/" class="item-nav">IFSP - CJO</a>
+                <a href="https://wa.me/5512991154846" class="item-nav">Contato</a>
+                <a href="perfil/" class="item-nav">Perfil</a>
+                <a href="sobre/" class="item-nav">Sobre</a>
+            </div>
+            <div class="footer-direita">
+                <span class="footer-copyright">2026 - Enzo Monoo</span>
+            </div>
+        </div>
+    </footer>
+    <!-- Scripts -->
+    <script type="text/javascript" src="../js/carrinho.js"></script>
+</body>
+</html>
+
+<!-- 0% IA -->
